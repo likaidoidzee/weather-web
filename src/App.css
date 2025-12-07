@@ -1,0 +1,85 @@
+body {
+  background-color: #191b1f;
+  margin: 0;
+  overflow-y: hidden;
+  padding: 15px;
+  box-sizing: border-box;
+
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  justify-content: center;
+}
+
+.leftSide {
+  background-color: #252222;
+  width: 452px;
+  height: calc(100vh - 30px);
+  border-radius: 28px;
+  padding-left: 55px;
+  padding-right: 55px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rightSide {
+  width: 100%;
+  height: calc(100vh - 30px);
+  border-radius: 28px;
+  background-color: #252222;
+}
+
+.wheatherInput {
+  all: unset;
+  background-color: #c2d4d3;
+  border-radius: 25px;
+  margin-top: 40px;
+  color: #7e7c7c;
+  padding: 9px 20px 9px 20px;
+  height: 40px;
+  font-size: 24px;
+}
+
+.mainImage {
+  width: 150px;
+  height: 150px;
+  margin: auto;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+
+.temp {
+  font-size: 48px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.infoDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 50px;
+  background-color: #191b1f;
+  height: 78px;
+  width: 100%;
+  border-radius: 20px;
+}
+
+.day {
+  color: white;
+  font-size: 20px;
+}
+.wind{
+  color: white;
+  font-size: 20px;
+}
+.windDiv{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
